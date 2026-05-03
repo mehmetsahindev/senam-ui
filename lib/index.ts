@@ -1,1 +1,4 @@
-export { Button } from "@/components/ui/button"
+import "@/index.css"
+
+export { Button } from "@/components/button"
+export { SenamProvider, useSenam } from "@/providers/senam-provider"

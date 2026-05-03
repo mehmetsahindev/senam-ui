@@ -4,8 +4,8 @@
   "singleQuote": false,
   "tabWidth": 2,
   "trailingComma": "es5",
-  "printWidth": 80,
+  "printWidth": 130,
   "plugins": ["prettier-plugin-tailwindcss"],
-  "tailwindStylesheet": "src/index.css",
+  "tailwindStylesheet": "lib/index.css",
   "tailwindFunctions": ["cn", "cva"]
 }

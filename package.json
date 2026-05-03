@@ -10,7 +10,8 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/senam-ui.es.js",
       "require": "./dist/senam-ui.umd.js"
-    }
+    },
+    "./style.css": "./dist/senam-ui.css"
   },
   "files": [
     "dist"

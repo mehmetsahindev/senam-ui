@@ -1,6 +1,6 @@
 # Senam UI
 
-Lightweight React UI library. Currently in development.
+React UI library. Currently in development.
 
 ## Status
 
